@@ -1,0 +1,118 @@
+@import url("https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@300;400;500;600;700&display=swap");
+
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  :root {
+    --radius: 0.5rem;
+    /* Force dark billiards theme */
+    --background: 0.085 0.012 230;
+    --foreground: 0.963 0.005 220;
+    --card: 0.155 0.016 220;
+    --card-foreground: 0.963 0.005 220;
+    --popover: 0.155 0.016 220;
+    --popover-foreground: 0.963 0.005 220;
+    --primary: 0.723 0.193 142.5;
+    --primary-foreground: 0.09 0.01 230;
+    --secondary: 0.22 0.018 218;
+    --secondary-foreground: 0.963 0.005 220;
+    --muted: 0.18 0.015 220;
+    --muted-foreground: 0.672 0.018 220;
+    --accent: 0.22 0.018 218;
+    --accent-foreground: 0.963 0.005 220;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.963 0.005 220;
+    --border: 0.22 0.018 218;
+    --input: 0.22 0.018 218;
+    --ring: 0.723 0.193 142.5;
+    --chart-1: 0.723 0.193 142.5;
+    --chart-2: 0.65 0.16 180;
+    --chart-3: 0.75 0.17 75;
+    --chart-4: 0.62 0.22 25;
+    --chart-5: 0.56 0.18 280;
+    --sidebar: 0.11 0.015 225;
+    --sidebar-foreground: 0.963 0.005 220;
+    --sidebar-primary: 0.723 0.193 142.5;
+    --sidebar-primary-foreground: 0.09 0.01 230;
+    --sidebar-accent: 0.18 0.015 220;
+    --sidebar-accent-foreground: 0.963 0.005 220;
+    --sidebar-border: 0.22 0.018 218;
+    --sidebar-ring: 0.723 0.193 142.5;
+    /* Custom billiards tokens */
+    --green-accent: 0.723 0.193 142.5;
+    --green-glow: 0.835 0.195 148;
+    --green-btn: 0.725 0.185 145;
+    --felt-dark: 0.38 0.14 155;
+    --felt-light: 0.62 0.18 148;
+  }
+
+  .dark {
+    --background: 0.085 0.012 230;
+    --foreground: 0.963 0.005 220;
+    --card: 0.155 0.016 220;
+    --card-foreground: 0.963 0.005 220;
+    --popover: 0.155 0.016 220;
+    --popover-foreground: 0.963 0.005 220;
+    --primary: 0.723 0.193 142.5;
+    --primary-foreground: 0.09 0.01 230;
+    --secondary: 0.22 0.018 218;
+    --secondary-foreground: 0.963 0.005 220;
+    --muted: 0.18 0.015 220;
+    --muted-foreground: 0.672 0.018 220;
+    --accent: 0.22 0.018 218;
+    --accent-foreground: 0.963 0.005 220;
+    --destructive: 0.62 0.22 25;
+    --destructive-foreground: 0.963 0.005 220;
+    --border: 0.22 0.018 218;
+    --input: 0.22 0.018 218;
+    --ring: 0.723 0.193 142.5;
+    --chart-1: 0.723 0.193 142.5;
+    --chart-2: 0.65 0.16 180;
+    --chart-3: 0.75 0.17 75;
+    --chart-4: 0.62 0.22 25;
+    --chart-5: 0.56 0.18 280;
+    --sidebar: 0.11 0.015 225;
+    --sidebar-foreground: 0.963 0.005 220;
+    --sidebar-primary: 0.723 0.193 142.5;
+    --sidebar-primary-foreground: 0.09 0.01 230;
+    --sidebar-accent: 0.18 0.015 220;
+    --sidebar-accent-foreground: 0.963 0.005 220;
+    --sidebar-border: 0.22 0.018 218;
+    --sidebar-ring: 0.723 0.193 142.5;
+  }
+
+  * {
+    @apply border-border;
+  }
+
+  html,
+  body {
+    @apply bg-background text-foreground;
+    font-family: "Plus Jakarta Sans", sans-serif;
+    min-height: 100vh;
+  }
+}
+
+@layer utilities {
+  .table-in-use-glow {
+    box-shadow: 0 0 0 1.5px oklch(0.723 0.193 142.5), 0 0 20px
+      oklch(0.723 0.193 142.5 / 0.35), 0 0 40px oklch(0.723 0.193 142.5 / 0.15);
+  }
+  .green-text-glow {
+    text-shadow: 0 0 12px oklch(0.835 0.195 148 / 0.8);
+  }
+  .sidebar-nav-active {
+    background: linear-gradient(
+      90deg,
+      oklch(0.723 0.193 142.5 / 0.18) 0%,
+      oklch(0.723 0.193 142.5 / 0.05) 100%
+    );
+    border-left: 2.5px solid oklch(0.723 0.193 142.5);
+  }
+  .scrollbar-thin {
+    scrollbar-width: thin;
+    scrollbar-color: oklch(0.22 0.018 218) transparent;
+  }
+}
